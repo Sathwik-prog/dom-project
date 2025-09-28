@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>DOM + Arrays + Validation</title>
+</head>
+<body>
+  <h1 id="one">Welcome</h1>
+
+  <h2>Array / Object Demo</h2>
+  <button id="showObject">Show Object</button>
+  <button id="showArrayIndex">Show Array[1]</button>
+  <button id="showJoin">Join Array</button>
+  <button id="popArray">Pop Last</button>
+  <div id="out"></div>
+
+  <h2>Login Form</h2>
+  <form id="loginForm" onsubmit="validate(event)">
+    Email: <input type="email" id="email"><br><br>
+    Password: <input type="password" id="password" minlength="8"><br><br>
+    Age: <input type="number" id="age" min="12" max="50"><br><br>
+    <button type="submit">Login</button>
+    <div id="message"></div>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
